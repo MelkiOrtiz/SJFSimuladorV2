@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="SJFScheduler1:jar2">
+    <output-path>$PROJECT_DIR$/out/artifacts/SJFScheduler1_jar2</output-path>
+    <root id="archive" name="SJFScheduler1.jar">
+      <element id="module-output" name="SJFScheduler1" />
+    </root>
+  </artifact>
+</component>
